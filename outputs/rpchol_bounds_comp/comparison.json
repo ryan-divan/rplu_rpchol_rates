@@ -1,0 +1,139 @@
+{
+  "parameters": {
+    "seed": 0,
+    "n": 200,
+    "n_runs": 30,
+    "quick": false,
+    "cases": [
+      "geom09",
+      "geom04",
+      "geom02",
+      "alg2",
+      "alg4",
+      "alg8"
+    ],
+    "python": "3.14.5",
+    "numpy": "2.5.2",
+    "matplotlib": "3.11.1",
+    "rng": "PCG64"
+  },
+  "images": {
+    "geom09.png": {
+      "original_pixel_match": true,
+      "json_redraw_pixel_match": true,
+      "changed_pixels": 0,
+      "original_unchanged_from_git_HEAD": true,
+      "original_sha256": "bb6d52f217f8aac024f16399ff6fe9b47a389ae8704b3b541dd72011c9cf346e"
+    },
+    "geom04.png": {
+      "original_pixel_match": true,
+      "json_redraw_pixel_match": true,
+      "changed_pixels": 0,
+      "original_unchanged_from_git_HEAD": true,
+      "original_sha256": "dbf0521489ece68623f4e4e508a182096c9b4553a118157ac15d4b2d108db33d"
+    },
+    "geom02.png": {
+      "original_pixel_match": true,
+      "json_redraw_pixel_match": true,
+      "changed_pixels": 0,
+      "original_unchanged_from_git_HEAD": true,
+      "original_sha256": "9cbfd9055a704941e178bf02ef4eea56849848894033eabc711a4f0bd9a4302d"
+    },
+    "alg2.png": {
+      "original_pixel_match": true,
+      "json_redraw_pixel_match": true,
+      "changed_pixels": 0,
+      "original_unchanged_from_git_HEAD": true,
+      "original_sha256": "a8404b6a33fc1c6c8d03c377d83f1a8fb8dd41dcef088de5ee72d4be93743432"
+    },
+    "alg4.png": {
+      "original_pixel_match": true,
+      "json_redraw_pixel_match": true,
+      "changed_pixels": 0,
+      "original_unchanged_from_git_HEAD": true,
+      "original_sha256": "250e3e16d5301a50bbc0935bdff0b7a3ee47553bc3050b610c419c1ae3e30e40"
+    },
+    "alg8.png": {
+      "original_pixel_match": true,
+      "json_redraw_pixel_match": true,
+      "changed_pixels": 0,
+      "original_unchanged_from_git_HEAD": true,
+      "original_sha256": "fe4f032344cad98606f1f2bd4a06bc0a09c8cfe97cdcc2cd39fd81e09494109a"
+    },
+    "legend.png": {
+      "original_pixel_match": true,
+      "json_redraw_pixel_match": true,
+      "changed_pixels": 0,
+      "original_unchanged_from_git_HEAD": true,
+      "original_sha256": "8b370edcfe198b4b8bc9042f3283aa5f2701017f1a3c3508b3ae96feb7f6fddf"
+    }
+  },
+  "data": {
+    "geom09": {
+      "trial_shape": [
+        30,
+        200
+      ],
+      "all_trials_match_independent_seeded_replay": true,
+      "mean_matches_trials": true,
+      "min_matches_trials": true,
+      "max_matches_trials": true,
+      "all_bounds_match_independent_replay": true
+    },
+    "geom04": {
+      "trial_shape": [
+        30,
+        200
+      ],
+      "all_trials_match_independent_seeded_replay": true,
+      "mean_matches_trials": true,
+      "min_matches_trials": true,
+      "max_matches_trials": true,
+      "all_bounds_match_independent_replay": true
+    },
+    "geom02": {
+      "trial_shape": [
+        30,
+        200
+      ],
+      "all_trials_match_independent_seeded_replay": true,
+      "mean_matches_trials": true,
+      "min_matches_trials": true,
+      "max_matches_trials": true,
+      "all_bounds_match_independent_replay": true
+    },
+    "alg2": {
+      "trial_shape": [
+        30,
+        176
+      ],
+      "all_trials_match_independent_seeded_replay": true,
+      "mean_matches_trials": true,
+      "min_matches_trials": true,
+      "max_matches_trials": true,
+      "all_bounds_match_independent_replay": true
+    },
+    "alg4": {
+      "trial_shape": [
+        30,
+        181
+      ],
+      "all_trials_match_independent_seeded_replay": true,
+      "mean_matches_trials": true,
+      "min_matches_trials": true,
+      "max_matches_trials": true,
+      "all_bounds_match_independent_replay": true
+    },
+    "alg8": {
+      "trial_shape": [
+        30,
+        191
+      ],
+      "all_trials_match_independent_seeded_replay": true,
+      "mean_matches_trials": true,
+      "min_matches_trials": true,
+      "max_matches_trials": true,
+      "all_bounds_match_independent_replay": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.pyc
+.DS_Store
+code/cpp/lib/
+
+# Local environments, editors, and generated results
+/.venv/
+/.vscode/
+__pycache__/
+.pytest_cache/
+/generated_figs/

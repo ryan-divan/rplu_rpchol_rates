@@ -1,0 +1,10 @@
+name: rplu-rates-native
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5
+  - matplotlib=3.11
+  - compilers=1.11
+  - llvm-openmp=22
+  - make

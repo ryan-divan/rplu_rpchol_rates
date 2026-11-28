@@ -1,0 +1,7 @@
+name: rplu-rates-figures
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5
+  - matplotlib=3.11

@@ -1,0 +1,3 @@
+# Paper figure drivers and redraws from the archived results
+numpy
+matplotlib
